@@ -6437,6 +6437,11 @@
 		"guidelines": "https://gitlab.gnome.org/Teams/Design/brand/-/blob/master/brand-book.pdf"
 	},
 	{
+		"title": "GNOME UI",
+		"hex": "9141AC",
+		"source": "https://github.com/ElJijuna/gnome-ui/blob/6595f5c318585ff7c2889980db3e92759c9b9a2c/public/assets/logo.svg"
+	},
+	{
 		"title": "GNU",
 		"hex": "A42E2B",
 		"source": "https://gnu.org",
